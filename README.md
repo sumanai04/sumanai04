@@ -6,12 +6,4 @@ My thesis compared U-Net and DeepLabV3 for diabetic retinopathy lesion segmentat
 
 **Tech I use daily:** Python, PyTorch, SQL, Power BI, JavaScript, .NET, Flutter, Firebase, Redis.
 
-**Projects worth mentioning:**
-
-- [DR_Segmentation](https://github.com/sumanai04/DR_Segmentation_UNet_DeepLabV3) — Retinal lesion segmentation with U-Net & DeepLabV3, trained on an A100
-- [MusicClassifyDL](https://github.com/sumanai04/MusicClassifyDL.git) — Genre classification from audio spectrograms using CNNs
-- [Retail BI Dashboard](https://app.powerbi.com/view?r=eyJrIjoiY2JiZDFmMTMtZjVkZC00NTE4LTllZWYtNWE2YjlhMzIzMmMxIiwidCI6ImFmMmMwNzM0LWNiNDItNDY0Zi1iNmJmLTJhMjQxYjZhZGE1NiIsImMiOjEwfQ%3D%3D) — Multi-page Power BI dashboard analyzing 10K+ retail records
-- [HandGestureSystem](https://github.com/sumanai04/HandGestureSystem.git) — Real-time hand gesture recognition for IoT control
-- [StuntingApp](https://github.com/sumanai04/StuntingApp.git) — Child growth screening calculator for rural communities
-
 [Portfolio](https://sumanai04.github.io/Portfolio/) · [LinkedIn](https://www.linkedin.com/in/fathi-al-adha-hylmi-1378b324b) · [GitHub](https://github.com/sumanai04)
